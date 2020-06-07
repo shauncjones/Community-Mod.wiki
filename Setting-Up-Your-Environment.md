@@ -1,6 +1,3 @@
-
-# Setting Up Your Environment
-
 > Note: This tutorial is created on windows and commands may vary on other systems.
 ## Install the JDK (Java Development Kit)
 To develop Minecraft mods you must have the Java Development Kit installed. If you've already done this you can skip this section.
