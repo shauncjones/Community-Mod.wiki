@@ -7,29 +7,29 @@ Below is a list of tutorials. Planned tutorials are italicized.
 * Creating your first item & block
 * Creating your first tools & armor
 * Creating a mod configuration
-_* Creating your own creative tab_
-_* Creating your own recipes_
-_* Creating your own ore & making it generate_
-_* Creating your own tree & making it generate_
-_* Creating your own biome_
-_* Creating a custom world type_
-_* Creating your own entity_
-_* Creating custom sounds_
-_* Creating custom mob drops_
-_* Creating custom block models_
-_* Creating and generating structures_
-_* Creating a custom furnace_
-_* Creating a custom food_
-_* Creating a custom crop_
-_* Ore Dictionary integration_
-_* Just Enough Items (JEI) integration_
-_* Creating a custom chest_
-_* Intro to Forge Energy_
-_* Forge Energy Generator_
-_* Forge Energy Electric Furnace_
-_* Forge Energy Storage_
-_* Creating a custom door_
-_* Creating custom fluids & liquids_
+* _Creating your own creative tab_
+* _Creating your own recipes_
+* _Creating your own ore & making it generate_
+* _Creating your own tree & making it generate_
+* _Creating your own biome_
+* _Creating a custom world type_
+* _Creating your own entity_
+* _Creating custom sounds_
+* _Creating custom mob drops_
+* _Creating custom block models_
+* _Creating and generating structures_
+* _Creating a custom furnace_
+* _Creating a custom food_
+* _Creating a custom crop_
+* _Ore Dictionary integration_
+* _Just Enough Items (JEI) integration_
+* _Creating a custom chest_
+* _Intro to Forge Energy_
+* _Forge Energy Generator_
+* _Forge Energy Electric Furnace_
+* _Forge Energy Storage_
+* _Creating a custom door_
+* _Creating custom fluids & liquids_
 * Compiling your mod
 
 
