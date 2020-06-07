@@ -66,11 +66,11 @@ With these methods the basic mod file is complete. The full file should looks as
     @Mod(modid = Reference.MODID, name = Reference.MODNAME, version = Reference.VERSION)
     public class CommunityMod{ 
     
-		@Mod.Instance 
+            @Mod.Instance 
 	    public static CommunityMod instance;
     
-		@SidedProxy(clientSide = Reference.CLIENTPROXYCLASS, serverSide = Reference.SERVERPROXYCLASS) 
-		public static CommonProxy proxy;   
+	    @SidedProxy(clientSide = Reference.CLIENTPROXYCLASS, serverSide = Reference.SERVERPROXYCLASS) 
+	    public static CommonProxy proxy;   
 		 
 	    @Mod.EventHandler public void preInit(FMLPreInitializationEvent event){ 
 		    proxy.preInit(event)
