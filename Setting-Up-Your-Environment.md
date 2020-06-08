@@ -2,7 +2,7 @@
 ## Install the JDK (Java Development Kit)
 To develop Minecraft mods you must have the Java Development Kit installed. If you've already done this you can skip this section.
 
-Installing the JDK is as simple as downloading the installer and running it. It can be downloaded from [here](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html)
+Installing the JDK is as simple as downloading the installer and running it. It can be downloaded from [here](https://www.oracle.com/java/technologies/javase/javase-jdk8-downloads.html).
 You must also set the "path" of the JDK. You can find a tutorial on how to do that [here](https://www.youtube.com/watch?v=rzto4yY3pVw).
 
 ## Installation of Intellij IDEA
