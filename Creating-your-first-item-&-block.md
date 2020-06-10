@@ -275,6 +275,6 @@ You will notice the simplicity. Items are specified using `item.UNLOCALIZED-NAME
 Now if you load the game both of our created items will have names!
 
 ## Going Forward
-You now have a mod that adds a simple item and block. We will cover making tools and armor out of our new item in the next tutorial!
-You can find the next tutorial [here](https://github.com/shauncjones/Community-Mod/wiki/Creating-your-first-tools-&-armor).
+You now have a mod that adds a simple item and block.
+You can find the next tutorials [here](https://github.com/shauncjones/Community-Mod/wiki/1.12.2).
 
