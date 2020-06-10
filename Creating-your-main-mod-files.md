@@ -157,5 +157,5 @@ Both classes are identical just named differently you may notice that the class 
 
 ## Going Forward
 You now have a working mod. Sure it does nothing but your game should load and you should see your mod in the mod list.
-You can find the next tutorial [here](https://github.com/shauncjones/Community-Mod/wiki/Creating-your-first-item-&-block).
+You can find the next tutorials [here](https://github.com/shauncjones/Community-Mod/wiki/1.12.2).
 
