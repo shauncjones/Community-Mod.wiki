@@ -5,7 +5,7 @@ Below is a list of tutorials. Planned tutorials are marked with a strikethrough.
 ## Minecraft 1.12 Tutorials
 * [Setting up your environment](https://github.com/shauncjones/Community-Mod/wiki/Setting-Up-Your-Environment)
 * [Creating your main mod files](https://github.com/shauncjones/Community-Mod/wiki/Creating-your-main-mod-files)
-* Creating your first item & block
+* [Creating your first item & block](https://github.com/shauncjones/Community-Mod/wiki/Creating-your-first-item-&-block)
 * Creating your first tools & armor
 * Creating a mod configuration
 * Creating your own creative tab
